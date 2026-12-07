@@ -1,0 +1,5 @@
+When viewing a character, the user should have the option to view it being drawn.
+
+Information on radical meanings should be available somewhere in the app, ideally as part of a chatacter's display. A radical's entry should include characters in a filterable list ranked by HSK level.
+
+A phrasebook might be useful, but the emphasis should be on learning to read characters, so the content should focus on written language likely to be encountered in public.
